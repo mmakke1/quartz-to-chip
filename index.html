@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A bilingual engineering exhibit about how quartz becomes a computer chip.">
+<title>Quartz to Chip · 从石英到芯片</title>
+<link rel="stylesheet" href="style.css">
+<script src="exhibit.js" defer></script>
+</head>
+<body>
+<header class="bar"><a href="#top">QUARTZ TO CHIP <span lang="zh-Hans">从石英到芯片</span></a><nav aria-label="Main"><a href="#journey">Journey <span lang="zh-Hans">流程</span></a><a href="#lab">Pattern lab <span lang="zh-Hans">光刻实验</span></a></nav></header>
+<main id="top">
+<section class="hero wrap">
+<div><h1>How does sand become a computer chip?</h1><p class="translation" lang="zh-Hans">沙子如何变成计算机芯片？</p><p class="intro">Follow silicon from a quartz crystal to a working circuit.<br><span lang="zh-Hans">追踪硅如何从石英中的元素变成可工作的电路。</span></p><a class="action" href="#journey">Start the journey <span lang="zh-Hans">开始探索</span> ↓</a></div>
+<figure><img src="quartz.webp" alt="Translucent quartz crystals / 透明的石英晶体"><figcaption>Quartz · Silicon dioxide <span lang="zh-Hans">石英 · 二氧化硅</span></figcaption></figure>
+</section>
+<section class="wrap chapter" id="journey">
+<h2>From mineral to circuit <span lang="zh-Hans">从矿物到电路</span></h2>
+<p class="intro">Select a stage to see what changes in the material. <span lang="zh-Hans">选择工序，观察每一步改变了什么。</span></p>
+<div class="stage-selector" id="journey-tabs" aria-label="Manufacturing stages"></div>
+<div class="journey-panel">
+<canvas id="journey-art" width="920" height="380" role="img"></canvas>
+<div class="journey-copy" aria-live="polite"><h3 id="journey-name"></h3><p id="journey-en"></p><p lang="zh-Hans" id="journey-zh"></p></div>
+</div>
+</section>
+<section class="wrap chapter" id="lab">
+<div class="lab-head"><h2>Transfer a pattern <span lang="zh-Hans">把图形转移到薄膜上</span></h2><button type="button" id="present">Present fullscreen <span lang="zh-Hans">全屏演示</span></button></div>
+<div class="lab-shell" id="lab-shell">
+<div class="lab-top">
+<div><label for="mask">Mask <span lang="zh-Hans">掩模图形</span></label> <select id="mask"><option value="pair">Two openings / 双开口</option><option value="single">One opening / 单开口</option></select></div>
+<div class="lab-controls"><button type="button" id="back" aria-label="Previous stage / 上一步">←</button><button type="button" id="next" class="action">Next / 下一步 →</button></div>
+</div>
+<div class="step-strip" id="steps" aria-label="Pattern transfer steps"></div>
+<div class="lab-main">
+<figure class="section-view"><canvas id="stack" width="920" height="350" role="img"></canvas><figcaption>Wafer cross-section <span lang="zh-Hans">晶圆剖面</span></figcaption></figure>
+<aside class="lab-side"><figure><canvas id="top-view" width="360" height="178" role="img"></canvas><figcaption>Top view <span lang="zh-Hans">俯视图</span></figcaption></figure><div aria-live="polite"><h3 id="step-title"></h3><p id="step-en"></p><p id="step-zh" lang="zh-Hans"></p></div></aside>
+</div>
+<div class="lab-bottom"><div class="legend"><span style="--swatch:#668bad">Silicon / 硅</span><span style="--swatch:#58dbc5">Target film / 目标薄膜</span><span style="--swatch:#f6af67">Resist / 光刻胶</span><span style="--swatch:#f7d488">Exposed resist / 已曝光光刻胶</span></div><small>Keys / 按键 ← → · Not to scale / 非按比例</small></div>
+</div>
+</section>
+</main>
+<footer class="wrap"><p>Process references / 工艺来源 · <a href="https://www.sumcosi.com/english/products/process/">SUMCO</a> · <a href="https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made">ASML</a> · <a href="https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/">MIT OpenCourseWare</a></p><p>Quartz photo / 石英照片 · Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized and converted / 已缩放并转换格式</p></footer>
+</body>
+</html>
